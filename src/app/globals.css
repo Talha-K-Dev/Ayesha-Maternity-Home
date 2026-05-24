@@ -1,0 +1,39 @@
+@import "tailwindcss";
+
+:root {
+  /* Dark, premium "midnight clinic" palette */
+  --background: #06070b;
+  --foreground: #e6edf3;
+  --card: #0c1222;
+  --muted: #0f1931;
+  --border: rgba(230, 237, 243, 0.12);
+  --primary: #6ae4d6; /* mint */
+  --primary-foreground: #041012;
+  --accent: #ff4d9a; /* neon rose */
+  --accent-foreground: #0b0f14;
+  --ring: rgba(106, 228, 214, 0.35);
+}
+
+@theme inline {
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --color-card: var(--card);
+  --color-muted: var(--muted);
+  --color-border: var(--border);
+  --color-primary: var(--primary);
+  --color-primary-foreground: var(--primary-foreground);
+  --color-accent: var(--accent);
+  --color-accent-foreground: var(--accent-foreground);
+  --color-ring: var(--ring);
+  --font-sans: var(--font-sans);
+  --font-display: var(--font-display);
+}
+
+body {
+  background: var(--background);
+  color: var(--foreground);
+}
+
+::selection {
+  background: rgba(255, 77, 154, 0.30);
+}
